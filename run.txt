@@ -1,0 +1,2 @@
+streamlit run app.py
+use force-server=true when needed
